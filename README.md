@@ -11,7 +11,7 @@ Open http://localhost:8765/ (English) and http://localhost:8765/pl/ (Polish).
 - `index.html`, `press.html` - English game page and press kit. `pl/index.html`, `pl/press.html` - Polish versions.
   All links are relative so the site works under `/superblocksar/`.
 - `assets/style.css` - the stylesheet. `assets/fonts/` - Rajdhani Bold (woff2 subset) and its OFL licence.
-- `assets/` - web-optimized images (hero art without title text, four real gameplay screenshots, favicon, `og.jpg`).
+- `assets/` - web-optimized images (hero art without title text, four real gameplay screenshots from the store set, favicon, `og.jpg`).
 - `assets/press/` - full-size downloads for the press kit (icon, cover art, wordmark, screenshots); `assets/press/thumbs/` are the previews.
 - `.nojekyll` - tells GitHub Pages to serve files as they are. `preview/` - local screenshots, git-ignored.
 - Pages are edited by hand in all four HTML files; keep EN and PL in sync.
